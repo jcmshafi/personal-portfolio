@@ -105,16 +105,16 @@ export default function Projects() {
       )
     },
     {
-      id: "devflow",
-      name: "DevFlow Platform",
-      category: "Developer Collaboration & Q&A Workspace",
-      tech: ["Next.js", "TypeScript", "Tailwind CSS", "MongoDB", "Redux Toolkit", "Express.js"],
-      shortDesc: "A collaborative developer Q&A forum with full voting, user badges gamification, profile statistics, and global search aggregate pipelines.",
-      longDesc: "Designed and implemented a rich developer collaborative Q&A hub mimicking community forums. Built robust question post engines, markdown rich-text input editors, voting dynamics for questions and answers, a custom reputation metric system that awards badges (Gold, Silver, Bronze), user profiles, and responsive filter directories.",
-      liveLink: "https://github.com/jcmshafi",
-      githubLink: "https://github.com/jcmshafi",
-      challenges: "Creating performant full-text searches using MongoDB index fields, building secure input sanitize guards to completely eradicate XSS vulnerabilities inside markdown posts, and resolving complex aggregate query pipelines for user reputation calculations.",
-      improvements: "Integrate a real-time collaborative code sandbox editor, deploy a Gemini AI feature that automatically summarizes solutions or drafts answers, and implement Slack webhook integrations for user question updates.",
+      id: "devpulse",
+      name: "DevPulse",
+      category: "REST API Backend",
+      tech: ["TypeScript", "Express 5", "PostgreSQL", "Node.js", "JWT", "bcrypt", "tsx"],
+      shortDesc: "A robust issue-tracking backend API built with TypeScript, Express, and PostgreSQL, supporting RBAC authorization and JWT credentials.",
+      longDesc: "DevPulse is a TypeScript, Express, and PostgreSQL REST API built for tracking software issues. It supports user registration and login with secure bcrypt password hashing, JWT-based credentials authentication, contributor and maintainer role authorizations, full CRUD operations on software issues, server-side filtering (by status, type) and sorting (newest/oldest), standard JSON error handlers, and auto-initialization of tables on cold starts.",
+      liveLink: "https://a2devpulse-steel.vercel.app/",
+      githubLink: "https://github.com/jcmshafi/a2devpulse",
+      challenges: "Developing type-safe JWT payloads mapped directly into custom Express Request interfaces, managing relative foreign-key deletion cascades when purging user profiles, and managing database connection pool boundaries in serverless server cold starts.",
+      improvements: "Implement dynamic migrations and type-safety schemas using Prisma ORM, set up active status notification alerts with NodeMailer, and build a matching frontend React dashboard to visually explore the API endpoints.",
       graphic: (
         <svg viewBox="0 0 400 200" className="w-full h-full object-cover">
           <rect width="400" height="200" fill="#09090b" />
@@ -123,33 +123,42 @@ export default function Projects() {
             <line x1="0" y1="90" x2="380" y2="90" />
             <line x1="0" y1="150" x2="380" y2="150" />
           </g>
-          {/* Coding and gamification graphics */}
-          <g transform="translate(60, 40)" fill="none" stroke="rgba(255,255,255,0.08)" strokeWidth="1.5">
-            <rect width="280" height="120" rx="6" />
-            <line x1="0" y1="20" x2="280" y2="20" />
-            {/* Editor elements */}
-            <path d="M15,40 L35,40" stroke="#f43f5e" strokeWidth="2" strokeLinecap="round" />
-            <path d="M45,40 L95,40" stroke="#8b5cf6" strokeWidth="2" strokeLinecap="round" />
-            <path d="M15,54 L65,54" stroke="#06b6d4" strokeWidth="2" strokeLinecap="round" />
-            <path d="M15,68 L110,68" stroke="#10b981" strokeWidth="2" strokeLinecap="round" />
-            {/* Comments block */}
-            <rect x="15" y="85" width="130" height="24" rx="4" fill="rgba(255,255,255,0.02)" />
-            <circle cx="27" cy="97" r="5" fill="#52525b" stroke="none" />
-            <line x1="38" y1="94" x2="135" y2="94" stroke="#3f3f46" strokeWidth="1.5" />
-            <line x1="38" y1="100" x2="95" y2="100" stroke="#3f3f46" strokeWidth="1.5" />
-            {/* Badges sidebar */}
-            <rect x="165" y="32" width="100" height="77" rx="4" fill="rgba(255,255,255,0.01)" />
-            <text x="215" y="46" fill="#a5b4fc" fontSize="7" fontWeight="bold" textAnchor="middle">REPUTATION</text>
-            {/* Badges badges */}
-            <g transform="translate(178, 65)">
-              <circle cx="0" cy="0" r="10" fill="#fbbf24" stroke="none" />
-              <text x="0" y="3" fill="#78350f" fontSize="8" fontWeight="extrabold" textAnchor="middle">G</text>
-              <circle cx="28" cy="0" r="10" fill="#94a3b8" stroke="none" />
-              <text x="28" y="3" fill="#1e293b" fontSize="8" fontWeight="extrabold" textAnchor="middle">S</text>
-              <circle cx="56" cy="0" r="10" fill="#b45309" stroke="none" />
-              <text x="56" y="3" fill="#fff" fontSize="8" fontWeight="extrabold" textAnchor="middle">B</text>
+          {/* API Server & Database mockup */}
+          <g transform="translate(80, 40)" fill="none" stroke="rgba(255,255,255,0.08)" strokeWidth="1.5">
+            {/* Database cylinders */}
+            <g transform="translate(160, 20)">
+              {/* Cylinder 1 (Top) */}
+              <ellipse cx="40" cy="15" rx="30" ry="10" stroke="url(#violet-cyan-grad)" />
+              <path d="M10,15 L10,35 A30,10 0 0,0 70,35 L70,15" stroke="url(#violet-cyan-grad)" />
+              {/* Cylinder 2 (Middle) */}
+              <path d="M10,35 L10,55 A30,10 0 0,0 70,55 L70,35" stroke="url(#violet-cyan-grad)" />
+              {/* Cylinder 3 (Bottom) */}
+              <path d="M10,55 L10,75 A30,10 0 0,0 70,75 L70,55" stroke="url(#violet-cyan-grad)" />
+              <text x="40" y="48" fill="#a5b4fc" fontSize="7" fontWeight="bold" stroke="none" textAnchor="middle">POSTGRES</text>
             </g>
+            {/* Server Card */}
+            <g transform="translate(10, 25)">
+              <rect width="110" height="60" rx="6" stroke="rgba(255,255,255,0.15)" />
+              <line x1="0" y1="20" x2="110" y2="20" stroke="rgba(255,255,255,0.08)" />
+              {/* LED signals */}
+              <circle cx="15" cy="10" r="3" fill="#10b981" stroke="none" />
+              <circle cx="27" cy="10" r="3" fill="#6366f1" stroke="none" />
+              <text x="45" y="13" fill="#ffffff" fontSize="8" fontWeight="bold" stroke="none">EXPRESS API</text>
+              {/* Code line shapes */}
+              <line x1="15" y1="32" x2="70" y2="32" stroke="#3f3f46" strokeWidth="2" />
+              <line x1="15" y1="42" x2="95" y2="42" stroke="#3f3f46" strokeWidth="2" />
+              <line x1="15" y1="50" x2="50" y2="50" stroke="#06b6d4" strokeWidth="2" />
+            </g>
+            {/* Network arrows */}
+            <path d="M125,55 L155,55" stroke="#3f3f46" strokeDasharray="3,3" />
+            <polygon points="155,55 150,52 150,58" fill="#3f3f46" stroke="none" />
           </g>
+          <defs>
+            <linearGradient id="violet-cyan-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stopColor="#8b5cf6" />
+              <stop offset="100%" stopColor="#06b6d4" />
+            </linearGradient>
+          </defs>
         </svg>
       )
     }

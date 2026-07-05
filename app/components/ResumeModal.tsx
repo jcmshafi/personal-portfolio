@@ -39,13 +39,6 @@ export default function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
               Download PDF
             </a>
             <button
-              onClick={handlePrint}
-              className="flex items-center gap-2 px-4 py-2 text-xs font-semibold border border-white/10 hover:bg-white/5 text-zinc-300 hover:text-white rounded-lg transition-colors"
-            >
-              <Icons.FileText size={14} />
-              Print Web version
-            </button>
-            <button
               onClick={onClose}
               className="p-2 text-zinc-400 hover:text-white transition-colors"
             >

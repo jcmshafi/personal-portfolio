@@ -134,7 +134,7 @@ export default function Hero({ onOpenResume }: HeroProps) {
                 alt="Shafiujjaman Shafi"
                 width={384}
                 height={384}
-                className="w-full h-full object-cover z-10 transition-transform duration-500 group-hover:scale-105"
+                className="w-full h-full object-cover object-top z-10 transition-transform duration-500 group-hover:scale-105"
                 priority
               />
             </div>
