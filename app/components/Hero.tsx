@@ -2,6 +2,7 @@
 
 import React from "react";
 import * as Icons from "./Icons";
+import Image from "next/image";
 
 interface HeroProps {
   onOpenResume: () => void;
@@ -127,75 +128,15 @@ export default function Hero({ onOpenResume }: HeroProps) {
               {/* Animated Inner Gradients */}
               <div className="absolute inset-0 bg-gradient-to-tr from-violet-600 via-transparent to-cyan-500 opacity-20 group-hover:opacity-40 transition-opacity duration-700" />
               
-              {/* Premium Developer Avatar Vector SVG */}
-              <svg
-                viewBox="0 0 200 200"
-                className="w-[80%] h-[80%] text-zinc-200 z-10 transition-transform duration-500 group-hover:scale-105"
-              >
-                {/* Background Grid */}
-                <defs>
-                  <pattern id="avatar-grid" width="10" height="10" patternUnits="userSpaceOnUse">
-                    <path d="M 10 0 L 0 0 0 10" fill="none" stroke="rgba(255,255,255,0.05)" strokeWidth="0.5" />
-                  </pattern>
-                  <linearGradient id="cyber-grad" x1="0%" y1="0%" x2="100%" y2="100%">
-                    <stop offset="0%" stopColor="#8b5cf6" />
-                    <stop offset="50%" stopColor="#6366f1" />
-                    <stop offset="100%" stopColor="#06b6d4" />
-                  </linearGradient>
-                </defs>
-                <circle cx="100" cy="100" r="90" fill="url(#avatar-grid)" />
-
-                {/* Tech Code Lines Floating */}
-                <path d="M25,60 L50,60" stroke="#8b5cf6" strokeWidth="2" strokeLinecap="round" opacity="0.6" className="animate-pulse" />
-                <path d="M140,50 L170,50" stroke="#06b6d4" strokeWidth="2" strokeLinecap="round" opacity="0.6" />
-                <path d="M30,130 L60,130" stroke="#6366f1" strokeWidth="2" strokeLinecap="round" opacity="0.4" />
-                
-                {/* Developer Character Silhouette */}
-                {/* Body/Shoulders */}
-                <path
-                  d="M50,165 C50,140 70,125 100,125 C130,125 150,140 150,165 Z"
-                  fill="url(#cyber-grad)"
-                  opacity="0.85"
-                />
-                
-                {/* Laptop Outline */}
-                <path
-                  d="M65,140 L135,140 L145,160 L55,160 Z"
-                  fill="#18181b"
-                  stroke="#3f3f46"
-                  strokeWidth="2"
-                />
-                {/* Code Screen Glow */}
-                <polygon points="70,143 130,143 125,157 75,157" fill="rgba(6,182,212,0.15)" />
-                <path d="M90,150 L110,150" stroke="#06b6d4" strokeWidth="2" strokeLinecap="round" />
-                
-                {/* Head */}
-                <circle cx="100" cy="85" r="22" fill="#e4e4e7" />
-                {/* Hair */}
-                <path d="M78,85 C78,65 95,60 110,63 C118,65 123,73 122,81 C115,80 108,72 100,75 C95,77 90,82 78,85 Z" fill="#18181b" />
-                {/* Glasses */}
-                <path d="M88,85 L97,85 M103,85 L112,85" stroke="#4f46e5" strokeWidth="2.5" strokeLinecap="round" />
-                <line x1="97" y1="85" x2="103" y2="85" stroke="#4f46e5" strokeWidth="1.5" />
-                
-                {/* Coding Symbol < /> floating above */}
-                <path
-                  d="M 65,40 L 55,45 L 65,50"
-                  fill="none"
-                  stroke="#8b5cf6"
-                  strokeWidth="2"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                />
-                <path
-                  d="M 135,40 L 145,45 L 135,50"
-                  fill="none"
-                  stroke="#06b6d4"
-                  strokeWidth="2"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                />
-                <line x1="103" y1="36" x2="97" y2="54" stroke="#6366f1" strokeWidth="2" strokeLinecap="round" />
-              </svg>
+              {/* User Official Profile Photograph */}
+              <Image
+                src="/profile.jpg"
+                alt="Shafiujjaman Shafi"
+                width={384}
+                height={384}
+                className="w-full h-full object-cover z-10 transition-transform duration-500 group-hover:scale-105"
+                priority
+              />
             </div>
             
             {/* Dynamic floating tags */}

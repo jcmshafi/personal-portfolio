@@ -29,12 +29,21 @@ export default function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
             <h3 className="text-lg font-semibold text-white">Shafiujjaman Shafi - Resume</h3>
           </div>
           <div className="flex items-center gap-3">
-            <button
-              onClick={handlePrint}
-              className="flex items-center gap-2 px-4 py-2 text-xs font-semibold bg-indigo-600 text-white rounded-lg hover:bg-indigo-500 transition-colors shadow-lg shadow-indigo-600/20"
+            <a
+              href="https://drive.google.com/file/d/1tAQWqBT_er7rlwvR1ZV-kMNmgvusPM9Q/view?usp=sharing"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center gap-2 px-4 py-2 text-xs font-semibold bg-indigo-600 hover:bg-indigo-500 text-white rounded-lg transition-colors shadow-lg shadow-indigo-600/20"
             >
               <Icons.Download size={14} />
-              Save PDF / Print
+              Download PDF
+            </a>
+            <button
+              onClick={handlePrint}
+              className="flex items-center gap-2 px-4 py-2 text-xs font-semibold border border-white/10 hover:bg-white/5 text-zinc-300 hover:text-white rounded-lg transition-colors"
+            >
+              <Icons.FileText size={14} />
+              Print Web version
             </button>
             <button
               onClick={onClose}
